@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FloresOps Torrent</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">FLORESOPS<span class="dot">.</span>TORRENT</div>
+      <div class="status">ENGINE ONLINE</div>
+    </header>
+
+    <main class="panel">
+      <h1>Add Torrent</h1>
+      <p class="sub">Paste a magnet link. Movies, music, anything.</p>
+
+      <form id="add-form">
+        <input id="magnet" type="text" placeholder="magnet:?xt=urn:btih:..." autocomplete="off" />
+        <button type="submit">START</button>
+      </form>
+
+      <div id="status" class="status-msg"></div>
+    </main>
+
+    <section class="grid" id="library"></section>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
